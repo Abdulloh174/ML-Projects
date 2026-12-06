@@ -1,0 +1,10 @@
+.venv/
+poetry.toml
+data/
+artifacts/
+reports/
+tests/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/

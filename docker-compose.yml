@@ -1,0 +1,25 @@
+services:
+  tabular:
+    build:
+      context: ./heart-disease-tabular
+      dockerfile: Dockerfile
+    ports:
+      - "127.0.0.1:8101:8080"
+    environment:
+      PORT: "8080"
+      MODEL_BUNDLE_DIR: /app/artifacts/current
+      MAX_BODY_BYTES: "8192"
+    volumes:
+      - ./heart-disease-tabular/artifacts:/app/artifacts:ro
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health', timeout=3)",
+        ]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+      start_period: 5s

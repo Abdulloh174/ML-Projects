@@ -1,0 +1,1593 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-06T06:07:46.584996+00:00",
+  "dataset": "processed.cleveland.data",
+  "raw_data_sha256": "a74b7efa387bc9d108d7d0115d831fe9b414b29ae7124f331b622b4efa0427c8",
+  "config_sha256": "2262894e18a4376755cadb23b6b95dd388e6b522723936b43cf7e538d448b8f8",
+  "seed": 42,
+  "split_strategy": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=seed) grouped by normalized 7-feature duplicate_group_id: fold 0 -> holdout (~20%), fold 1 -> val (~20%), folds 2-4 -> train (~60%).",
+  "feature_columns": [
+    "age",
+    "trestbps",
+    "chol",
+    "sex",
+    "cp",
+    "fbs",
+    "restecg"
+  ],
+  "excluded_features": [
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "patient_independence_note": "UCI processed.cleveland.data does not include persistent patient identifiers. Exact duplicate predictor rows are grouped before splitting, but patient independence across non-identical rows remains unverified.",
+  "duplicate_audit": {
+    "total_rows": 303,
+    "unique_feature_groups": 303,
+    "duplicate_group_count": 0,
+    "rows_in_duplicate_groups": 0,
+    "conflicting_label_group_count": 0,
+    "duplicate_groups": [],
+    "conflicting_groups": [],
+    "handling_rule": "All rows sharing identical normalized 7-feature predictor vectors are assigned the same duplicate_group_id and kept together within a single partition and CV fold. No duplicate rows are silently dropped; any label conflict is reported transparently."
+  },
+  "overlap_checks": {
+    "passed": true,
+    "row_key_overlaps": {
+      "holdout_vs_train": 0,
+      "holdout_vs_val": 0,
+      "train_vs_val": 0
+    },
+    "duplicate_group_overlaps": {
+      "holdout_vs_train": 0,
+      "holdout_vs_val": 0,
+      "train_vs_val": 0
+    }
+  },
+  "split_summary": {
+    "train": {
+      "rows": 181,
+      "fraction": 0.5974,
+      "positives": 83,
+      "negatives": 98,
+      "prevalence": 0.4586,
+      "unique_duplicate_groups": 181
+    },
+    "val": {
+      "rows": 61,
+      "fraction": 0.2013,
+      "positives": 28,
+      "negatives": 33,
+      "prevalence": 0.459,
+      "unique_duplicate_groups": 61
+    },
+    "holdout": {
+      "rows": 61,
+      "fraction": 0.2013,
+      "positives": 28,
+      "negatives": 33,
+      "prevalence": 0.459,
+      "unique_duplicate_groups": 61
+    }
+  },
+  "records": [
+    {
+      "source_row_key": "cleveland_row_000",
+      "duplicate_group_id": "grp_7a32c0969f64",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_001",
+      "duplicate_group_id": "grp_51b540e3975f",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_002",
+      "duplicate_group_id": "grp_872ae6c6a934",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_003",
+      "duplicate_group_id": "grp_b8083a01af86",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_004",
+      "duplicate_group_id": "grp_0650faf9c6f1",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_005",
+      "duplicate_group_id": "grp_6f3211ea2cd8",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_006",
+      "duplicate_group_id": "grp_e9def161b8e3",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_007",
+      "duplicate_group_id": "grp_07cfbd2516a0",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_008",
+      "duplicate_group_id": "grp_ce75d146f587",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_009",
+      "duplicate_group_id": "grp_4f86c1f37bf6",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_010",
+      "duplicate_group_id": "grp_0725102eb972",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_011",
+      "duplicate_group_id": "grp_88593f3ef8b1",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_012",
+      "duplicate_group_id": "grp_ad7a49109519",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_013",
+      "duplicate_group_id": "grp_f64de3f894b2",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_014",
+      "duplicate_group_id": "grp_3879a3b6a5e1",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_015",
+      "duplicate_group_id": "grp_b48b4ac64562",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_016",
+      "duplicate_group_id": "grp_e9d46cde7baa",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_017",
+      "duplicate_group_id": "grp_5046027c3256",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_018",
+      "duplicate_group_id": "grp_ba6c3e44fa6f",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_019",
+      "duplicate_group_id": "grp_66693e7461f8",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_020",
+      "duplicate_group_id": "grp_99ac87269926",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_021",
+      "duplicate_group_id": "grp_9fdfde1693d2",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_022",
+      "duplicate_group_id": "grp_f6bd6536ad48",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_023",
+      "duplicate_group_id": "grp_c6de0905df22",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_024",
+      "duplicate_group_id": "grp_c8bbe6071238",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_025",
+      "duplicate_group_id": "grp_872710365061",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_026",
+      "duplicate_group_id": "grp_6b8f1b12f048",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_027",
+      "duplicate_group_id": "grp_47efb431836f",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_028",
+      "duplicate_group_id": "grp_8ace5655f29c",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_029",
+      "duplicate_group_id": "grp_710e2e5699bf",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_030",
+      "duplicate_group_id": "grp_61ecb8325188",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_031",
+      "duplicate_group_id": "grp_25c854981e0b",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_032",
+      "duplicate_group_id": "grp_e7fc02baf006",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_033",
+      "duplicate_group_id": "grp_5ffb7e387e61",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_034",
+      "duplicate_group_id": "grp_01fe839f4860",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_035",
+      "duplicate_group_id": "grp_c64e0da16fde",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_036",
+      "duplicate_group_id": "grp_2a84644baa4c",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_037",
+      "duplicate_group_id": "grp_d2c80cdbca3e",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_038",
+      "duplicate_group_id": "grp_b567d13e7e57",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_039",
+      "duplicate_group_id": "grp_afe205265082",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_040",
+      "duplicate_group_id": "grp_43a20bc378bb",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_041",
+      "duplicate_group_id": "grp_8176a9fca798",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_042",
+      "duplicate_group_id": "grp_da69ceca652c",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_043",
+      "duplicate_group_id": "grp_4ff1ab23c32e",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_044",
+      "duplicate_group_id": "grp_d98f6db4d65c",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_045",
+      "duplicate_group_id": "grp_51f8e8388401",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_046",
+      "duplicate_group_id": "grp_bfee401e669a",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_047",
+      "duplicate_group_id": "grp_d78ff1a36d53",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_048",
+      "duplicate_group_id": "grp_edb6ca9a05e0",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_049",
+      "duplicate_group_id": "grp_6c17ac26e16d",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_050",
+      "duplicate_group_id": "grp_8d6873ef6a9a",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_051",
+      "duplicate_group_id": "grp_2a289a920327",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_052",
+      "duplicate_group_id": "grp_7796d85a8aef",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_053",
+      "duplicate_group_id": "grp_17df294086d3",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_054",
+      "duplicate_group_id": "grp_fda5e72076c3",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_055",
+      "duplicate_group_id": "grp_224a37ea3199",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_056",
+      "duplicate_group_id": "grp_d1a790d44833",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_057",
+      "duplicate_group_id": "grp_996c1991eb67",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_058",
+      "duplicate_group_id": "grp_65e7c431771a",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_059",
+      "duplicate_group_id": "grp_8634fe377682",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_060",
+      "duplicate_group_id": "grp_03d30b632d97",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_061",
+      "duplicate_group_id": "grp_2272119ffea3",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_062",
+      "duplicate_group_id": "grp_5be9b849ab56",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_063",
+      "duplicate_group_id": "grp_0e573356aea2",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_064",
+      "duplicate_group_id": "grp_783798ee1430",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_065",
+      "duplicate_group_id": "grp_074d3e827fd4",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_066",
+      "duplicate_group_id": "grp_ab8c7f321d98",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_067",
+      "duplicate_group_id": "grp_0328d03dbbd1",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_068",
+      "duplicate_group_id": "grp_0001fa0062fd",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_069",
+      "duplicate_group_id": "grp_702258f9c604",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_070",
+      "duplicate_group_id": "grp_3c0436bf32f3",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_071",
+      "duplicate_group_id": "grp_8ac5e5554e84",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_072",
+      "duplicate_group_id": "grp_ce7aa73049ff",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_073",
+      "duplicate_group_id": "grp_d05cfb7b76d1",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_074",
+      "duplicate_group_id": "grp_74efb1ea3b25",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_075",
+      "duplicate_group_id": "grp_5584168dab6b",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_076",
+      "duplicate_group_id": "grp_e6e7ad39ce8a",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_077",
+      "duplicate_group_id": "grp_58519bf0be0b",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_078",
+      "duplicate_group_id": "grp_27f0e1ccebdb",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_079",
+      "duplicate_group_id": "grp_2c725959d141",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_080",
+      "duplicate_group_id": "grp_2221e607d038",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_081",
+      "duplicate_group_id": "grp_ede78b33061b",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_082",
+      "duplicate_group_id": "grp_6694c2ea0643",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_083",
+      "duplicate_group_id": "grp_664e9919f9cb",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_084",
+      "duplicate_group_id": "grp_5ab043c89f64",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_085",
+      "duplicate_group_id": "grp_53bf9aa0d36d",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_086",
+      "duplicate_group_id": "grp_4b4dadb5a66a",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_087",
+      "duplicate_group_id": "grp_bfb20d086ce2",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_088",
+      "duplicate_group_id": "grp_a8e1b3cf20f0",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_089",
+      "duplicate_group_id": "grp_60b962e23c20",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_090",
+      "duplicate_group_id": "grp_bc9245fe091d",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_091",
+      "duplicate_group_id": "grp_0208e86e9e22",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_092",
+      "duplicate_group_id": "grp_560fba066a23",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_093",
+      "duplicate_group_id": "grp_26ee40472949",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_094",
+      "duplicate_group_id": "grp_7764bae687cf",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_095",
+      "duplicate_group_id": "grp_378ddfb27c89",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_096",
+      "duplicate_group_id": "grp_715dd68fb066",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_097",
+      "duplicate_group_id": "grp_2409ebff87f1",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_098",
+      "duplicate_group_id": "grp_937854193285",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_099",
+      "duplicate_group_id": "grp_56a2a729367d",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_100",
+      "duplicate_group_id": "grp_56860c1afe85",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_101",
+      "duplicate_group_id": "grp_396e78f3a306",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_102",
+      "duplicate_group_id": "grp_99d51671492f",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_103",
+      "duplicate_group_id": "grp_ad25f2840a97",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_104",
+      "duplicate_group_id": "grp_2b87b9d40425",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_105",
+      "duplicate_group_id": "grp_b00637c111cd",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_106",
+      "duplicate_group_id": "grp_6a752b8e83f3",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_107",
+      "duplicate_group_id": "grp_8daf75a97ec0",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_108",
+      "duplicate_group_id": "grp_20b6e685382c",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_109",
+      "duplicate_group_id": "grp_6b344d1b8389",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_110",
+      "duplicate_group_id": "grp_1eefd65d2bab",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_111",
+      "duplicate_group_id": "grp_3e1eb3ac32fb",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_112",
+      "duplicate_group_id": "grp_aa547f0b254c",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_113",
+      "duplicate_group_id": "grp_5c96fe95bca3",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_114",
+      "duplicate_group_id": "grp_71e5390b9477",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_115",
+      "duplicate_group_id": "grp_2555d2802d38",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_116",
+      "duplicate_group_id": "grp_5d536bd8df91",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_117",
+      "duplicate_group_id": "grp_4ade53e657ad",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_118",
+      "duplicate_group_id": "grp_ed8abb27effa",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_119",
+      "duplicate_group_id": "grp_2345b4fecaa1",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_120",
+      "duplicate_group_id": "grp_048cc6c6342e",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_121",
+      "duplicate_group_id": "grp_0eb2e1f3a306",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_122",
+      "duplicate_group_id": "grp_2bd9d30b5b1b",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_123",
+      "duplicate_group_id": "grp_2517a182632c",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_124",
+      "duplicate_group_id": "grp_3cc8af356b55",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_125",
+      "duplicate_group_id": "grp_a8ead0caa9ed",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_126",
+      "duplicate_group_id": "grp_2441b2698e38",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_127",
+      "duplicate_group_id": "grp_01bce001c7d7",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_128",
+      "duplicate_group_id": "grp_7a73404fd305",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_129",
+      "duplicate_group_id": "grp_de4bacc7572a",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_130",
+      "duplicate_group_id": "grp_417c7ddb4285",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_131",
+      "duplicate_group_id": "grp_62723b8eac61",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_132",
+      "duplicate_group_id": "grp_52428f4c227a",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_133",
+      "duplicate_group_id": "grp_d11c28106069",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_134",
+      "duplicate_group_id": "grp_c43dc89d45cf",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_135",
+      "duplicate_group_id": "grp_17e500dc9d91",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_136",
+      "duplicate_group_id": "grp_f5e3cb55ee52",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_137",
+      "duplicate_group_id": "grp_557126b261a9",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_138",
+      "duplicate_group_id": "grp_f0f7d1d54fb5",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_139",
+      "duplicate_group_id": "grp_428bc87260db",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_140",
+      "duplicate_group_id": "grp_47fcf62c68be",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_141",
+      "duplicate_group_id": "grp_bf8939d61220",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_142",
+      "duplicate_group_id": "grp_247556f54e5d",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_143",
+      "duplicate_group_id": "grp_c36c4a7c69d6",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_144",
+      "duplicate_group_id": "grp_3250afab8dd8",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_145",
+      "duplicate_group_id": "grp_81a8048de8b4",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_146",
+      "duplicate_group_id": "grp_ccc980da73b8",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_147",
+      "duplicate_group_id": "grp_35ca2658c011",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_148",
+      "duplicate_group_id": "grp_f3e3af7c7776",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_149",
+      "duplicate_group_id": "grp_26f40d98f342",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_150",
+      "duplicate_group_id": "grp_f7cc11254675",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_151",
+      "duplicate_group_id": "grp_047cc4a73c90",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_152",
+      "duplicate_group_id": "grp_759352a3e830",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_153",
+      "duplicate_group_id": "grp_81620eb21a69",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_154",
+      "duplicate_group_id": "grp_6deb22e96fbc",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_155",
+      "duplicate_group_id": "grp_68936208e2e6",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_156",
+      "duplicate_group_id": "grp_d6496eb8a8f1",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_157",
+      "duplicate_group_id": "grp_9599e55a242e",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_158",
+      "duplicate_group_id": "grp_39febf72845a",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_159",
+      "duplicate_group_id": "grp_4bdd0d1de9e3",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_160",
+      "duplicate_group_id": "grp_a214091e424a",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_161",
+      "duplicate_group_id": "grp_678248154df4",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_162",
+      "duplicate_group_id": "grp_2875ba1e78cd",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_163",
+      "duplicate_group_id": "grp_d5faf25c959b",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_164",
+      "duplicate_group_id": "grp_5feae0d4583f",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_165",
+      "duplicate_group_id": "grp_0385a7136b8b",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_166",
+      "duplicate_group_id": "grp_014319f90429",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_167",
+      "duplicate_group_id": "grp_6621e3c929d3",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_168",
+      "duplicate_group_id": "grp_2818ff4cfa4d",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_169",
+      "duplicate_group_id": "grp_81fcb4a08c65",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_170",
+      "duplicate_group_id": "grp_c6b5948a5fc0",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_171",
+      "duplicate_group_id": "grp_69c814fb6dda",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_172",
+      "duplicate_group_id": "grp_182d1285999f",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_173",
+      "duplicate_group_id": "grp_9e8beae5e934",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_174",
+      "duplicate_group_id": "grp_686e7602b17a",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_175",
+      "duplicate_group_id": "grp_60b88c22d134",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_176",
+      "duplicate_group_id": "grp_8442e65f0f06",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_177",
+      "duplicate_group_id": "grp_1446447d5f09",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_178",
+      "duplicate_group_id": "grp_c323f9674d5f",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_179",
+      "duplicate_group_id": "grp_2e9f01c3a116",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_180",
+      "duplicate_group_id": "grp_3494d51b884a",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_181",
+      "duplicate_group_id": "grp_5bf9f96724ac",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_182",
+      "duplicate_group_id": "grp_5417f93e70d2",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_183",
+      "duplicate_group_id": "grp_bb02b143ca60",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_184",
+      "duplicate_group_id": "grp_cf2d0d177496",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_185",
+      "duplicate_group_id": "grp_0bdaab79b62c",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_186",
+      "duplicate_group_id": "grp_fc85a609d9ce",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_187",
+      "duplicate_group_id": "grp_8dac5cc1df7a",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_188",
+      "duplicate_group_id": "grp_359d7fbfc7c5",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_189",
+      "duplicate_group_id": "grp_513ab9ee69e9",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_190",
+      "duplicate_group_id": "grp_dd1e5dcd9be5",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_191",
+      "duplicate_group_id": "grp_38a0ce42e251",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_192",
+      "duplicate_group_id": "grp_c184ce66c621",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_193",
+      "duplicate_group_id": "grp_b7edd687cd23",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_194",
+      "duplicate_group_id": "grp_5ef12f02b6ea",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_195",
+      "duplicate_group_id": "grp_194962d86569",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_196",
+      "duplicate_group_id": "grp_0da6a0fa987e",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_197",
+      "duplicate_group_id": "grp_7e92c630df06",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_198",
+      "duplicate_group_id": "grp_84a39a22e1ee",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_199",
+      "duplicate_group_id": "grp_f354fb91fd03",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_200",
+      "duplicate_group_id": "grp_6dfbeb717926",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_201",
+      "duplicate_group_id": "grp_a0d0add342fb",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_202",
+      "duplicate_group_id": "grp_855e9eb24f52",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_203",
+      "duplicate_group_id": "grp_0a6261c3b770",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_204",
+      "duplicate_group_id": "grp_1117ec338e22",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_205",
+      "duplicate_group_id": "grp_3e947ef1238e",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_206",
+      "duplicate_group_id": "grp_a9f6dd6c0951",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_207",
+      "duplicate_group_id": "grp_41d9c0b30b4f",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_208",
+      "duplicate_group_id": "grp_223920304f9b",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_209",
+      "duplicate_group_id": "grp_592b6f9f1894",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_210",
+      "duplicate_group_id": "grp_c62fdb7f2614",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_211",
+      "duplicate_group_id": "grp_c6cc897b5709",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_212",
+      "duplicate_group_id": "grp_b29c789ebff7",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_213",
+      "duplicate_group_id": "grp_d130241f42bd",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_214",
+      "duplicate_group_id": "grp_dabd2ab786d7",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_215",
+      "duplicate_group_id": "grp_b10c6d8cea41",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_216",
+      "duplicate_group_id": "grp_48ca9a9dbcac",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_217",
+      "duplicate_group_id": "grp_4eb4454f1086",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_218",
+      "duplicate_group_id": "grp_6b6823e114d5",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_219",
+      "duplicate_group_id": "grp_3c079032f37c",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_220",
+      "duplicate_group_id": "grp_0e05c9193c3b",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_221",
+      "duplicate_group_id": "grp_ff3c5c5b1abc",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_222",
+      "duplicate_group_id": "grp_44ae8409e180",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_223",
+      "duplicate_group_id": "grp_aa6b97717351",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_224",
+      "duplicate_group_id": "grp_64e2600e9721",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_225",
+      "duplicate_group_id": "grp_253ddcf4624e",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_226",
+      "duplicate_group_id": "grp_143e847df432",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_227",
+      "duplicate_group_id": "grp_db9c089237d1",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_228",
+      "duplicate_group_id": "grp_736abc77c27b",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_229",
+      "duplicate_group_id": "grp_8879a6ceb1c7",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_230",
+      "duplicate_group_id": "grp_dde72fd3337b",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_231",
+      "duplicate_group_id": "grp_7f367530eaf4",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_232",
+      "duplicate_group_id": "grp_ea68b8f07315",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_233",
+      "duplicate_group_id": "grp_e24bcb8dcbe3",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_234",
+      "duplicate_group_id": "grp_025a147e84dd",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_235",
+      "duplicate_group_id": "grp_54c2b537953c",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_236",
+      "duplicate_group_id": "grp_71b362dcacb2",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_237",
+      "duplicate_group_id": "grp_68881e223978",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_238",
+      "duplicate_group_id": "grp_d96b30ea03df",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_239",
+      "duplicate_group_id": "grp_359de7f96504",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_240",
+      "duplicate_group_id": "grp_e205182cd512",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_241",
+      "duplicate_group_id": "grp_e38d5a521c84",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_242",
+      "duplicate_group_id": "grp_489f8194340a",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_243",
+      "duplicate_group_id": "grp_47461380a08d",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_244",
+      "duplicate_group_id": "grp_e5831db5531d",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_245",
+      "duplicate_group_id": "grp_901fed4f664e",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_246",
+      "duplicate_group_id": "grp_d66711a06089",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_247",
+      "duplicate_group_id": "grp_8e18040d7885",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_248",
+      "duplicate_group_id": "grp_8e3f4b87579c",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_249",
+      "duplicate_group_id": "grp_a4a67c6f1d5b",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_250",
+      "duplicate_group_id": "grp_a8cc5069e001",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_251",
+      "duplicate_group_id": "grp_1d5cbbf51c56",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_252",
+      "duplicate_group_id": "grp_32de0747f6d5",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_253",
+      "duplicate_group_id": "grp_af880021e567",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_254",
+      "duplicate_group_id": "grp_4049b9120615",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_255",
+      "duplicate_group_id": "grp_2af4ad148c6a",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_256",
+      "duplicate_group_id": "grp_63898efb54a6",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_257",
+      "duplicate_group_id": "grp_d4871c81926c",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_258",
+      "duplicate_group_id": "grp_91f088e6e7d6",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_259",
+      "duplicate_group_id": "grp_bed98980eb0e",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_260",
+      "duplicate_group_id": "grp_08450e9e814a",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_261",
+      "duplicate_group_id": "grp_a646c8814adb",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_262",
+      "duplicate_group_id": "grp_4da0cd713fc1",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_263",
+      "duplicate_group_id": "grp_5792a581bb4b",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_264",
+      "duplicate_group_id": "grp_b09156cca96d",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_265",
+      "duplicate_group_id": "grp_2068d9f24605",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_266",
+      "duplicate_group_id": "grp_ddd26a913803",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_267",
+      "duplicate_group_id": "grp_aa8bb0ed173d",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_268",
+      "duplicate_group_id": "grp_5ff967e9fa40",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_269",
+      "duplicate_group_id": "grp_598270fb83f3",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_270",
+      "duplicate_group_id": "grp_093efd867a41",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_271",
+      "duplicate_group_id": "grp_a347c6cebdee",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_272",
+      "duplicate_group_id": "grp_f63dbf77b2e4",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_273",
+      "duplicate_group_id": "grp_b466dab00f7b",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_274",
+      "duplicate_group_id": "grp_be20e5bac961",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_275",
+      "duplicate_group_id": "grp_583bdbb76a3c",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_276",
+      "duplicate_group_id": "grp_29d7a8815449",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_277",
+      "duplicate_group_id": "grp_d11f991ba4ec",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_278",
+      "duplicate_group_id": "grp_550001ad9eb0",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_279",
+      "duplicate_group_id": "grp_785aad85bd09",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_280",
+      "duplicate_group_id": "grp_6f9ee220cbdd",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_281",
+      "duplicate_group_id": "grp_64e0cebe5df1",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_282",
+      "duplicate_group_id": "grp_0a372e291e2f",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_283",
+      "duplicate_group_id": "grp_29273c346110",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_284",
+      "duplicate_group_id": "grp_145fb1b83045",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_285",
+      "duplicate_group_id": "grp_72845ff18cd6",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_286",
+      "duplicate_group_id": "grp_e175dcf13fa6",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_287",
+      "duplicate_group_id": "grp_e95d2e6bfb30",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_288",
+      "duplicate_group_id": "grp_d073303b4c92",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_289",
+      "duplicate_group_id": "grp_0e3bd87cd467",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_290",
+      "duplicate_group_id": "grp_2643ac344c59",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_291",
+      "duplicate_group_id": "grp_74e3c16f0d00",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_292",
+      "duplicate_group_id": "grp_3b43a95069e5",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_293",
+      "duplicate_group_id": "grp_9c62b2f7adde",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_294",
+      "duplicate_group_id": "grp_647f45f50225",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_295",
+      "duplicate_group_id": "grp_6eaad0eb36b9",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_296",
+      "duplicate_group_id": "grp_8b2ae4b12568",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_297",
+      "duplicate_group_id": "grp_36e7e53f7fc2",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_298",
+      "duplicate_group_id": "grp_bb3d6ab287fa",
+      "split": "holdout"
+    },
+    {
+      "source_row_key": "cleveland_row_299",
+      "duplicate_group_id": "grp_f7960712f31f",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_300",
+      "duplicate_group_id": "grp_66ff8643038e",
+      "split": "val"
+    },
+    {
+      "source_row_key": "cleveland_row_301",
+      "duplicate_group_id": "grp_058ade5cfdf4",
+      "split": "train"
+    },
+    {
+      "source_row_key": "cleveland_row_302",
+      "duplicate_group_id": "grp_b7fe0a1963f9",
+      "split": "train"
+    }
+  ]
+}

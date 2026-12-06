@@ -1,0 +1,39 @@
+name: Portfolio CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "heart-disease-tabular/**"
+      - ".github/workflows/portfolio-ci.yml"
+  pull_request:
+    paths:
+      - "heart-disease-tabular/**"
+      - ".github/workflows/portfolio-ci.yml"
+
+jobs:
+  heart-disease-tabular:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: heart-disease-tabular
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install pinned Poetry
+        run: pip install --no-cache-dir poetry==2.5.1
+
+      - name: Install locked dependencies
+        run: poetry install --no-interaction --no-ansi
+
+      - name: Lint with Ruff
+        run: poetry run ruff check .
+
+      - name: Run unit & contract tests (synthetic fixtures)
+        run: poetry run pytest -q
