@@ -1,0 +1,80 @@
+[project]
+name = "heart-disease-tabular"
+model_version = "0.1.0"
+seed = 42
+
+[data]
+source_url = "https://archive.ics.uci.edu/ml/machine-learning-databases/heart-disease/processed.cleveland.data"
+uci_landing_url = "https://archive.ics.uci.edu/dataset/45/heart+disease"
+license = "CC BY 4.0"
+raw_filename = "processed.cleveland.data"
+expected_rows = 303
+raw_columns = [
+  "age",
+  "sex",
+  "cp",
+  "trestbps",
+  "chol",
+  "fbs",
+  "restecg",
+  "thalach",
+  "exang",
+  "oldpeak",
+  "slope",
+  "ca",
+  "thal",
+  "num",
+]
+numeric_features = ["age", "trestbps", "chol"]
+categorical_features = ["sex", "cp", "fbs", "restecg"]
+excluded_features = ["thalach", "exang", "oldpeak", "slope", "ca", "thal"]
+target_column = "num"
+
+[data.valid_categories]
+sex = [0, 1]
+cp = [1, 2, 3, 4]
+fbs = [0, 1]
+restecg = [0, 1, 2]
+
+[data.plausible_ranges]
+age = [18.0, 120.0]
+trestbps = [50.0, 300.0]
+chol = [50.0, 700.0]
+
+[split]
+train_fraction = 0.60
+val_fraction = 0.20
+holdout_fraction = 0.20
+cv_folds = 5
+
+[model_selection]
+scoring = "average_precision"
+# Promote a more complex candidate over logistic regression only when its mean CV AP
+# exceeds logistic regression by at least `complexity_sd_margin * logistic_cv_ap_sd`.
+complexity_sd_margin = 0.5
+
+[model_selection.logistic_regression]
+C = [0.05, 0.2, 1.0, 5.0]
+
+[model_selection.random_forest]
+n_estimators = [100, 200]
+max_depth = [3, 5, 8]
+
+[model_selection.hist_gradient_boosting]
+learning_rate = [0.03, 0.1]
+max_leaf_nodes = [7, 15]
+
+[calibration]
+cv_folds = 5
+method = "sigmoid"
+
+[threshold]
+precision_floor = 0.70
+min_positive_predictions = 1
+
+[serving]
+host = "0.0.0.0"
+port = 8080
+max_body_bytes = 8192
+benchmark_warmup_requests = 5
+benchmark_measured_requests = 40

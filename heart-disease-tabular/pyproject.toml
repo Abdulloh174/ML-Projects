@@ -1,0 +1,51 @@
+[tool.poetry]
+name = "heart-disease-tabular"
+version = "0.1.0"
+description = "Leak-safe tabular ML benchmark and FastAPI research demo on UCI Cleveland Heart Disease data."
+authors = ["Abdulloh174"]
+readme = "README.md"
+packages = [{ include = "heart_disease_tabular", from = "src" }]
+
+[tool.poetry.dependencies]
+python = ">=3.12,<3.13"
+fastapi = "^0.115.6"
+uvicorn = "^0.34.0"
+pydantic = "^2.10.4"
+scikit-learn = "^1.6.1"
+pandas = "^2.2.3"
+numpy = "^2.2.1"
+joblib = "^1.4.2"
+matplotlib = "^3.10.0"
+seaborn = "^0.13.2"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.4"
+httpx = "^0.28.1"
+ruff = "^0.9.1"
+
+[tool.poetry.scripts]
+hdt-train = "heart_disease_tabular.train:main"
+hdt-evaluate = "heart_disease_tabular.evaluate:main"
+hdt-foundations = "heart_disease_tabular.foundations_lab:main"
+hdt-serve = "heart_disease_tabular.api:main"
+
+[build-system]
+requires = ["poetry-core>=1.9.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/heart_disease_tabular/eda.py" = ["E501"]
+"src/heart_disease_tabular/evaluate.py" = ["E501"]
+"src/heart_disease_tabular/foundations_lab.py" = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
